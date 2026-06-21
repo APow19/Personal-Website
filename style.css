@@ -1,0 +1,126 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  overflow-x: hidden;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+  width: 100%;
+}
+
+/* Hero gradient background */
+.hero-bg {
+  background: linear-gradient(135deg, #0b1628 0%, #1e2d45 45%, #0b1628 100%);
+  position: relative;
+}
+
+.hero-bg::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image:
+    radial-gradient(ellipse at 25% 60%, rgba(245, 158, 11, 0.07) 0%, transparent 55%),
+    radial-gradient(ellipse at 80% 15%, rgba(99, 130, 200, 0.05) 0%, transparent 40%);
+  pointer-events: none;
+}
+
+/* Navbar: transparent by default, solid on scroll */
+#navbar {
+  background: transparent;
+}
+
+#navbar.scrolled {
+  background: rgba(11, 22, 40, 0.96);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.05);
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+}
+
+/* Service cards — equal height columns */
+.service-card {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Mobile menu slide-in */
+#mobile-menu:not(.hidden) {
+  animation: slideDown 0.2s ease forwards;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Custom checkbox interest labels */
+.interest-label {
+  user-select: none;
+  transition: border-color 0.15s, background-color 0.15s, color 0.15s;
+}
+
+.interest-label:hover {
+  border-color: rgba(245, 158, 11, 0.5);
+}
+
+.interest-label.is-checked {
+  border-color: #f59e0b;
+  background-color: rgba(245, 158, 11, 0.08);
+  color: #fde68a;
+}
+
+.interest-label.is-checked .check-icon {
+  border-color: #f59e0b;
+  background-color: rgba(245, 158, 11, 0.15);
+}
+
+.interest-label.is-checked .check-icon svg {
+  display: block;
+}
+
+/* Form input focus glow */
+input:focus,
+textarea:focus {
+  box-shadow: 0 0 0 2px rgba(245, 158, 11, 0.25);
+}
+
+/* Smooth scroll offset for fixed nav */
+section[id] {
+  scroll-margin-top: 80px;
+}
+
+/* Active nav link */
+.nav-link.active {
+  color: #f59e0b;
+}
+
+/* FAQ accordion */
+details summary::-webkit-details-marker { display: none; }
+details summary::marker { display: none; }
+
+details.faq-item[open] .faq-icon-plus { display: none; }
+details.faq-item[open] .faq-icon-minus { display: block !important; }
+
+/* Sticky CTA — slide away when contact is visible */
+#sticky-cta.cta-hidden {
+  transform: translateY(100%);
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* Safe area padding for iPhone home indicator */
+#sticky-cta {
+  padding-bottom: calc(0.75rem + env(safe-area-inset-bottom, 0px));
+}

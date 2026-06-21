@@ -1,0 +1,785 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Primary Meta -->
+  <title>Vantage Accounting | South Yorkshire</title>
+  <meta name="description" content="CGMA-qualified accountancy for small businesses across South Yorkshire and beyond. Bookkeeping, VAT, management accounts, strategic financial advice and more. From £85/month.">
+
+  <!-- Canonical -->
+  <link rel="canonical" href="https://yourdomain.com/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://yourdomain.com/">
+  <meta property="og:title" content="Vantage Accounting | South Yorkshire">
+  <meta property="og:description" content="CGMA-qualified accountancy for small businesses. From basic bookkeeping to strategic management accounts. Local, personal and straight-talking. From £85/month.">
+  <meta property="og:image" content="https://yourdomain.com/og-image.png">
+  <meta property="og:site_name" content="Vantage Accounting">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Vantage Accounting | South Yorkshire">
+  <meta name="twitter:description" content="CGMA-qualified accountancy for small businesses. From basic bookkeeping to strategic management accounts. From £85/month.">
+  <meta name="twitter:image" content="https://yourdomain.com/og-image.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": ["AccountingService", "ProfessionalService"],
+    "name": "Vantage Accounting",
+    "description": "CGMA-qualified accountancy for small businesses across South Yorkshire and the wider UK. From basic bookkeeping to strategic management accounts and financial planning.",
+    "url": "https://yourdomain.com",
+    "telephone": "[YOUR PHONE]",
+    "email": "[YOUR EMAIL]",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Barnsley",
+      "addressRegion": "South Yorkshire",
+      "addressCountry": "GB"
+    },
+    "areaServed": [
+      { "@type": "AdministrativeArea", "name": "South Yorkshire" },
+      { "@type": "AdministrativeArea", "name": "West Yorkshire" },
+      { "@type": "City", "name": "Sheffield" },
+      { "@type": "City", "name": "Barnsley" },
+      { "@type": "City", "name": "Rotherham" },
+      { "@type": "City", "name": "Doncaster" },
+      { "@type": "City", "name": "Wakefield" },
+      { "@type": "City", "name": "Leeds" },
+      { "@type": "Country", "name": "United Kingdom" }
+    ],
+    "priceRange": "££",
+    "knowsAbout": ["Bookkeeping", "VAT Returns", "Making Tax Digital", "Self Assessment", "Corporation Tax", "Payroll", "Company Accounts", "Website Design", "Local SEO"]
+  }
+  </script>
+</head>
+<body class="text-slate-800">
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 py-5">
+    <div class="max-w-6xl mx-auto px-6 flex items-center justify-between">
+
+      <a href="#home" class="text-white font-bold text-base leading-tight">
+        <span class="text-amber-400">Vantage</span> Accounting<br>
+        <span class="text-xs font-normal text-slate-400 tracking-widest uppercase">South Yorkshire</span>
+      </a>
+
+      <ul class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-300">
+        <li><a href="#services" class="nav-link hover:text-white transition-colors">Services</a></li>
+        <li><a href="#about" class="nav-link hover:text-white transition-colors">About</a></li>
+        <li><a href="#how-it-works" class="nav-link hover:text-white transition-colors">How It Works</a></li>
+        <li><a href="#faq" class="nav-link hover:text-white transition-colors">FAQ</a></li>
+        <li>
+          <a href="#contact" class="bg-amber-500 hover:bg-amber-400 text-slate-900 font-semibold px-4 py-2 rounded-lg transition-colors">
+            Get in Touch
+          </a>
+        </li>
+      </ul>
+
+      <button id="menu-btn" class="md:hidden text-white focus:outline-none" aria-label="Toggle navigation menu">
+        <svg id="icon-open" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+        <svg id="icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+        </svg>
+      </button>
+    </div>
+
+    <div id="mobile-menu" class="hidden md:hidden bg-slate-900 border-t border-slate-700/50 mt-4">
+      <ul class="flex flex-col px-6 py-5 gap-4 text-sm font-medium text-slate-300">
+        <li><a href="#services" class="block hover:text-amber-400 transition-colors" onclick="closeMobileMenu()">Services</a></li>
+        <li><a href="#about" class="block hover:text-amber-400 transition-colors" onclick="closeMobileMenu()">About</a></li>
+        <li><a href="#how-it-works" class="block hover:text-amber-400 transition-colors" onclick="closeMobileMenu()">How It Works</a></li>
+        <li><a href="#faq" class="block hover:text-amber-400 transition-colors" onclick="closeMobileMenu()">FAQ</a></li>
+        <li><a href="#contact" class="block bg-amber-500 text-slate-900 font-semibold px-4 py-2.5 rounded-lg text-center" onclick="closeMobileMenu()">Get in Touch</a></li>
+      </ul>
+    </div>
+  </nav>
+
+
+  <!-- ===== HERO ===== -->
+  <section id="home" class="min-h-screen hero-bg flex items-center pt-20">
+    <div class="max-w-6xl mx-auto px-6 py-14 md:py-24">
+      <div class="max-w-3xl">
+
+        <div class="inline-flex items-center gap-2 bg-amber-500/10 border border-amber-500/30 text-amber-300 text-xs font-semibold px-3 py-1.5 rounded-full mb-7 tracking-wide uppercase">
+          <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 20 20">
+            <path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"/>
+          </svg>
+          South Yorkshire &amp; Beyond
+        </div>
+
+        <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold text-white leading-tight mb-6">
+          Running a business?<br>
+          <span class="text-amber-400">Let&rsquo;s get you sorted.</span>
+        </h1>
+
+        <p class="text-lg md:text-xl text-slate-300 mb-3 leading-relaxed max-w-2xl">
+          Professional accountancy and a proper online presence &mdash; backed by CGMA-qualified expertise and delivered with a personal touch.
+        </p>
+        <p class="text-base text-slate-400 mb-10 max-w-xl">
+          No agencies. No call centres. Just straight-talking support for small businesses &mdash; wherever you are.
+        </p>
+
+        <div class="flex flex-wrap gap-4">
+          <a href="#services" class="bg-amber-500 hover:bg-amber-400 text-slate-900 font-bold px-6 py-3 rounded-lg transition-colors text-sm">
+            See What&rsquo;s Included
+          </a>
+          <a href="#contact" class="border border-slate-600 hover:border-amber-400 hover:text-amber-400 text-slate-300 font-medium px-6 py-3 rounded-lg transition-colors text-sm">
+            Get a Free Chat
+          </a>
+        </div>
+
+        <div class="flex flex-wrap gap-6 md:gap-10 mt-14 pt-8 border-t border-slate-700/60">
+          <div>
+            <div class="text-2xl font-bold text-amber-400">CGMA</div>
+            <div class="text-xs text-slate-500 mt-0.5">Qualified Accountant</div>
+          </div>
+          <div>
+            <div class="text-2xl font-bold text-amber-400">£85<span class="text-base font-normal">/mo</span></div>
+            <div class="text-xs text-slate-500 mt-0.5">Essentials from</div>
+          </div>
+          <div>
+            <div class="text-2xl font-bold text-amber-400">Local</div>
+            <div class="text-xs text-slate-500 mt-0.5">South Yorkshire based</div>
+          </div>
+          <div>
+            <div class="text-2xl font-bold text-amber-400">Fixed</div>
+            <div class="text-xs text-slate-500 mt-0.5">Monthly fee, no surprises</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ===== SERVICES / PRICING ===== -->
+  <section id="services" class="py-20 bg-white">
+    <div class="max-w-6xl mx-auto px-6">
+
+      <div class="text-center mb-14">
+        <p class="text-amber-500 font-semibold text-sm uppercase tracking-widest mb-2">Accountancy Services</p>
+        <h2 class="text-3xl md:text-4xl font-bold text-slate-900">Start simple. Grow into strategy.</h2>
+        <p class="text-slate-500 mt-4 max-w-2xl mx-auto leading-relaxed">Every client starts with solid, compliant accounts. As your business grows, our CGMA qualification means we go much further &mdash; turning your numbers into decisions, not just compliance.</p>
+      </div>
+
+      <!-- 3 pricing tiers -->
+      <div class="grid md:grid-cols-3 gap-6 items-stretch mb-8">
+
+        <!-- Tier 1: Essentials -->
+        <div class="service-card border border-slate-200 rounded-2xl p-7 hover:shadow-lg hover:border-slate-300 transition-all flex flex-col">
+          <div class="w-12 h-12 bg-slate-100 rounded-xl flex items-center justify-center mb-5">
+            <svg class="w-6 h-6 text-slate-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold text-slate-900 mb-1">Essentials</h3>
+          <p class="text-slate-500 text-sm mb-5 leading-relaxed">Everything you need to stay compliant and know where your money stands. The ideal starting point for sole traders and micro-businesses.</p>
+          <ul class="space-y-3 mb-6 flex-1">
+            <li class="flex items-start gap-2 text-sm text-slate-600">
+              <svg class="w-4 h-4 text-amber-500 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              Bookkeeping &amp; bank reconciliation
+            </li>
+            <li class="flex items-start gap-2 text-sm text-slate-600">
+              <svg class="w-4 h-4 text-amber-500 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              MTD-compliant digital records
+            </li>
+            <li class="flex items-start gap-2 text-sm text-slate-600">
+              <svg class="w-4 h-4 text-amber-500 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              Annual self assessment (SA100)
+            </li>
+            <li class="flex items-start gap-2 text-sm text-slate-600">
+              <svg class="w-4 h-4 text-amber-500 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              Quarterly income &amp; expense summary
+            </li>
+            <li class="flex items-start gap-2 text-sm text-slate-600">
+              <svg class="w-4 h-4 text-amber-500 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              HMRC correspondence handled
+            </li>
+          </ul>
+          <div class="border-t border-slate-100 pt-5">
+            <p class="text-xs text-slate-400 mb-1">Starting from</p>
+            <p class="text-2xl font-bold text-slate-900">£85<span class="text-sm font-normal text-slate-500">/month</span></p>
+          </div>
+          <a href="#contact" class="mt-4 block text-center border border-slate-200 hover:border-amber-400 hover:text-amber-600 text-slate-700 font-medium text-sm py-2.5 rounded-lg transition-colors">
+            Get Started
+          </a>
+        </div>
+
+        <!-- Tier 2: Professional (most popular) -->
+        <div class="service-card border-2 border-amber-400 rounded-2xl p-7 hover:shadow-xl transition-all flex flex-col relative">
+          <div class="absolute top-4 right-4 bg-amber-500 text-slate-900 text-xs font-bold px-2.5 py-1 rounded-full">
+            Most Popular
+          </div>
+          <div class="w-12 h-12 bg-amber-50 rounded-xl flex items-center justify-center mb-5">
+            <svg class="w-6 h-6 text-amber-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 11h.01M12 11h.01M15 11h.01M4 19h16a2 2 0 002-2V7a2 2 0 00-2-2H4a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold text-slate-900 mb-1">Professional</h3>
+          <p class="text-slate-500 text-sm mb-5 leading-relaxed">The complete compliance package for limited companies and growing businesses. Everything filed, everything handled &mdash; you focus on the business.</p>
+          <ul class="space-y-3 mb-6 flex-1">
+            <li class="flex items-start gap-2 text-sm text-slate-600">
+              <svg class="w-4 h-4 text-amber-500 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              Everything in Essentials
+            </li>
+            <li class="flex items-start gap-2 text-sm text-slate-600">
+              <svg class="w-4 h-4 text-amber-500 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              VAT returns &amp; MTD compliance
+            </li>
+            <li class="flex items-start gap-2 text-sm text-slate-600">
+              <svg class="w-4 h-4 text-amber-500 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              Payroll &amp; RTI submissions
+            </li>
+            <li class="flex items-start gap-2 text-sm text-slate-600">
+              <svg class="w-4 h-4 text-amber-500 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              Corporation Tax returns (CT600)
+            </li>
+            <li class="flex items-start gap-2 text-sm text-slate-600">
+              <svg class="w-4 h-4 text-amber-500 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              Company accounts preparation &amp; filing
+            </li>
+            <li class="flex items-start gap-2 text-sm text-slate-600">
+              <svg class="w-4 h-4 text-amber-500 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              Confirmation statements (Companies House)
+            </li>
+            <li class="flex items-start gap-2 text-sm text-slate-600">
+              <svg class="w-4 h-4 text-amber-500 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              Director salary &amp; dividend structuring
+            </li>
+          </ul>
+          <div class="border-t border-slate-100 pt-5">
+            <p class="text-xs text-slate-400 mb-1">Starting from</p>
+            <p class="text-2xl font-bold text-slate-900">£225<span class="text-sm font-normal text-slate-500">/month</span></p>
+          </div>
+          <a href="#contact" class="mt-4 block text-center bg-amber-500 hover:bg-amber-400 text-slate-900 font-semibold text-sm py-2.5 rounded-lg transition-colors">
+            Get Started
+          </a>
+        </div>
+
+        <!-- Tier 3: Strategic (CGMA flagship) -->
+        <div class="service-card rounded-2xl p-7 bg-slate-900 text-white relative overflow-hidden shadow-xl flex flex-col">
+          <div class="absolute top-4 right-4 bg-amber-500 text-slate-900 text-xs font-bold px-2.5 py-1 rounded-full">
+            CGMA-led
+          </div>
+          <div class="w-12 h-12 bg-amber-500/20 rounded-xl flex items-center justify-center mb-5">
+            <svg class="w-6 h-6 text-amber-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold mb-1">Strategic</h3>
+          <p class="text-slate-400 text-sm mb-5 leading-relaxed">Beyond compliance &mdash; your numbers turned into decisions. This is what the CGMA qualification is built for: management accounting and financial insight that a bookkeeper simply can&rsquo;t provide.</p>
+          <ul class="space-y-3 mb-6 flex-1">
+            <li class="flex items-start gap-2 text-sm text-slate-300">
+              <svg class="w-4 h-4 text-amber-400 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              Everything in Professional
+            </li>
+            <li class="flex items-start gap-2 text-sm text-slate-300">
+              <svg class="w-4 h-4 text-amber-400 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              <span><strong class="text-amber-300">Monthly management accounts</strong> &mdash; P&amp;L, balance sheet &amp; plain-English commentary</span>
+            </li>
+            <li class="flex items-start gap-2 text-sm text-slate-300">
+              <svg class="w-4 h-4 text-amber-400 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              Cash flow forecasting &amp; planning
+            </li>
+            <li class="flex items-start gap-2 text-sm text-slate-300">
+              <svg class="w-4 h-4 text-amber-400 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              Budget vs actual reporting
+            </li>
+            <li class="flex items-start gap-2 text-sm text-slate-300">
+              <svg class="w-4 h-4 text-amber-400 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              Quarterly business review &amp; planning session
+            </li>
+            <li class="flex items-start gap-2 text-sm text-slate-300">
+              <svg class="w-4 h-4 text-amber-400 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              Strategic tax planning
+            </li>
+            <li class="flex items-start gap-2 text-sm text-slate-300">
+              <svg class="w-4 h-4 text-amber-400 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              Priority access &amp; same-day response
+            </li>
+          </ul>
+          <div class="border-t border-slate-700 pt-5">
+            <p class="text-xs text-slate-400 mb-1">Starting from</p>
+            <p class="text-2xl font-bold text-amber-400">£425<span class="text-base font-normal text-slate-400">/month</span></p>
+          </div>
+          <a href="#contact" class="mt-4 block text-center bg-amber-500 hover:bg-amber-400 text-slate-900 font-semibold text-sm py-2.5 rounded-lg transition-colors">
+            Get Started
+          </a>
+        </div>
+
+      </div>
+
+      <!-- Website add-on banner -->
+      <div class="bg-slate-50 border border-slate-200 rounded-2xl p-7 md:p-8">
+        <div class="flex flex-col md:flex-row md:items-start gap-6">
+          <div class="w-12 h-12 bg-white border border-slate-200 rounded-xl flex items-center justify-center flex-shrink-0">
+            <svg class="w-6 h-6 text-slate-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"/>
+            </svg>
+          </div>
+          <div class="flex-1">
+            <h3 class="text-lg font-bold text-slate-900 mb-1">Add a Professional Website &amp; Online Presence</h3>
+            <p class="text-slate-500 text-sm leading-relaxed mb-5">No website yet? You&rsquo;re losing work to competitors who have one. We build fast, professional websites for small businesses and handle everything ongoing &mdash; so you never have to think about it again.</p>
+            <div class="grid sm:grid-cols-2 gap-x-8 gap-y-2.5 mb-2">
+              <div class="flex items-start gap-2 text-sm text-slate-600">
+                <svg class="w-4 h-4 text-amber-500 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                Custom-built, mobile-friendly site
+              </div>
+              <div class="flex items-start gap-2 text-sm text-slate-600">
+                <svg class="w-4 h-4 text-amber-500 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                Hosting, domain &amp; SSL managed for you
+              </div>
+              <div class="flex items-start gap-2 text-sm text-slate-600">
+                <svg class="w-4 h-4 text-amber-500 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                Google Business Profile setup &amp; optimisation
+              </div>
+              <div class="flex items-start gap-2 text-sm text-slate-600">
+                <svg class="w-4 h-4 text-amber-500 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                Local SEO so customers in your area find you
+              </div>
+              <div class="flex items-start gap-2 text-sm text-slate-600">
+                <svg class="w-4 h-4 text-amber-500 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                Monthly performance insights &amp; traffic reports
+              </div>
+              <div class="flex items-start gap-2 text-sm text-slate-600">
+                <svg class="w-4 h-4 text-amber-500 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                Content updates &amp; ongoing maintenance included
+              </div>
+            </div>
+            <p class="text-xs text-slate-400 mt-3">Already have a website? We can take it over and improve it instead.</p>
+          </div>
+          <div class="flex-shrink-0 md:text-right md:min-w-[140px]">
+            <p class="text-xs text-slate-400 mb-0.5">Add to any plan from</p>
+            <p class="text-2xl font-bold text-slate-900">£125<span class="text-sm font-normal text-slate-500">/month</span></p>
+            <a href="#contact" class="mt-3 inline-block border border-slate-300 hover:border-amber-400 hover:text-amber-600 text-slate-700 font-medium text-sm px-5 py-2.5 rounded-lg transition-colors">
+              Find Out More
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <p class="text-center text-sm text-slate-400 mt-6">All prices are exclusive of VAT &middot; Fixed monthly fee, no hidden extras &middot; Need something bespoke? <a href="#contact" class="text-amber-600 hover:text-amber-500 underline underline-offset-2">Get in touch.</a></p>
+
+    </div>
+  </section>
+
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about" class="py-20 bg-slate-50">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="max-w-3xl mx-auto">
+        <p class="text-amber-500 font-semibold text-sm uppercase tracking-widest mb-2">About Us</p>
+        <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-5">Local. Qualified.<br>Straightforward.</h2>
+        <p class="text-slate-600 mb-4 leading-relaxed">
+          We&rsquo;re a CGMA-qualified accountancy practice based in South Yorkshire, working with small businesses and sole traders who want professional support without the big-firm price tag or the runaround.
+        </p>
+        <p class="text-slate-600 mb-4 leading-relaxed">
+          Alongside accountancy, we build and manage professional websites &mdash; making us one of the very few practices that can genuinely handle both your finances and your online presence under one roof.
+        </p>
+        <p class="text-slate-600 mb-4 leading-relaxed">
+          We&rsquo;re based in South Yorkshire but work with clients across Yorkshire and the wider UK. Most of what we do can be handled remotely, so location is rarely a barrier. If you&rsquo;re nearby, we&rsquo;re happy to meet in person &mdash; if not, a call or video chat works just as well.
+        </p>
+        <p class="text-slate-600 mb-8 leading-relaxed">
+          No being passed around, no unexpected bills &mdash; just practical, reliable support from people who understand what running a small business actually involves.
+        </p>
+
+        <div class="flex flex-wrap gap-5 mb-8">
+          <div class="flex items-center gap-2 text-sm text-slate-600">
+            <svg class="w-5 h-5 text-amber-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"/>
+            </svg>
+            Based in South Yorkshire
+          </div>
+          <div class="flex items-center gap-2 text-sm text-slate-600">
+            <svg class="w-5 h-5 text-amber-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM4.332 8.027a6.012 6.012 0 011.912-2.706C6.512 5.73 6.974 6 7.5 6A1.5 1.5 0 019 7.5V8a2 2 0 004 0 2 2 0 011.523-1.943A5.977 5.977 0 0116 10c0 .34-.028.675-.083 1H15a2 2 0 00-2 2v2.197A5.973 5.973 0 0110 16v-2a2 2 0 00-2-2 2 2 0 01-2-2 2 2 0 00-1.668-1.973z" clip-rule="evenodd"/>
+            </svg>
+            Remote-friendly across the UK
+          </div>
+          <div class="flex items-center gap-2 text-sm text-slate-600">
+            <svg class="w-5 h-5 text-amber-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd" d="M6.267 3.455a3.066 3.066 0 001.745-.723 3.066 3.066 0 013.976 0 3.066 3.066 0 001.745.723 3.066 3.066 0 012.812 2.812c.051.643.304 1.254.723 1.745a3.066 3.066 0 010 3.976 3.066 3.066 0 00-.723 1.745 3.066 3.066 0 01-2.812 2.812 3.066 3.066 0 00-1.745.723 3.066 3.066 0 01-3.976 0 3.066 3.066 0 00-1.745-.723 3.066 3.066 0 01-2.812-2.812 3.066 3.066 0 00-.723-1.745 3.066 3.066 0 010-3.976 3.066 3.066 0 00.723-1.745 3.066 3.066 0 012.812-2.812zm7.44 5.252a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+            </svg>
+            CGMA Qualified Accountant
+          </div>
+        </div>
+
+        <a href="#contact" class="inline-block bg-amber-500 hover:bg-amber-400 text-slate-900 font-bold px-6 py-3 rounded-lg transition-colors text-sm">
+          Get in Touch
+        </a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ===== HOW IT WORKS ===== -->
+  <section id="how-it-works" class="py-20 bg-white">
+    <div class="max-w-6xl mx-auto px-6">
+
+      <div class="text-center mb-14">
+        <p class="text-amber-500 font-semibold text-sm uppercase tracking-widest mb-2">The Process</p>
+        <h2 class="text-3xl md:text-4xl font-bold text-slate-900">Simple from the start</h2>
+        <p class="text-slate-500 mt-4 max-w-xl mx-auto">No long contracts to sign before we&rsquo;ve even spoken. Here&rsquo;s how it works.</p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-10">
+
+        <div class="text-center">
+          <div class="w-20 h-20 bg-amber-50 border-2 border-amber-200 rounded-full flex items-center justify-center mx-auto mb-5">
+            <span class="text-2xl font-extrabold text-amber-500">1</span>
+          </div>
+          <h3 class="text-lg font-bold text-slate-900 mb-3">Free Initial Chat</h3>
+          <p class="text-slate-500 text-sm leading-relaxed">Tell us about your business and what you need. No commitment, no sales pitch &mdash; just an honest conversation to see if we can help.</p>
+        </div>
+
+        <div class="text-center">
+          <div class="w-20 h-20 bg-amber-50 border-2 border-amber-200 rounded-full flex items-center justify-center mx-auto mb-5">
+            <span class="text-2xl font-extrabold text-amber-500">2</span>
+          </div>
+          <h3 class="text-lg font-bold text-slate-900 mb-3">Tailored Proposal</h3>
+          <p class="text-slate-500 text-sm leading-relaxed">We&rsquo;ll put together a package based on what your business actually needs &mdash; not a one-size-fits-all deal. Clear pricing, no hidden extras.</p>
+        </div>
+
+        <div class="text-center">
+          <div class="w-20 h-20 bg-amber-50 border-2 border-amber-200 rounded-full flex items-center justify-center mx-auto mb-5">
+            <span class="text-2xl font-extrabold text-amber-500">3</span>
+          </div>
+          <h3 class="text-lg font-bold text-slate-900 mb-3">Ongoing Support</h3>
+          <p class="text-slate-500 text-sm leading-relaxed">Monthly service, consistent and reliable. We stay on top of your accounts and website so you don&rsquo;t have to think about it.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section id="testimonials" class="py-20 bg-slate-50">
+    <div class="max-w-6xl mx-auto px-6">
+
+      <div class="text-center mb-14">
+        <p class="text-amber-500 font-semibold text-sm uppercase tracking-widest mb-2">What Clients Say</p>
+        <h2 class="text-3xl md:text-4xl font-bold text-slate-900">Trusted by local businesses</h2>
+        <p class="text-slate-500 mt-4 max-w-xl mx-auto">Don&rsquo;t just take our word for it.</p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+
+        <div class="bg-white rounded-2xl p-7 border border-slate-200 shadow-sm flex flex-col">
+          <div class="flex gap-1 mb-5">
+            <svg class="w-4 h-4 text-amber-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-4 h-4 text-amber-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-4 h-4 text-amber-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-4 h-4 text-amber-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-4 h-4 text-amber-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          </div>
+          <p class="text-slate-600 text-sm leading-relaxed flex-1">&ldquo;Switched from a big accountancy firm and it&rsquo;s been a completely different experience. Everything gets explained in plain English and I always know exactly what&rsquo;s happening with my accounts.&rdquo;</p>
+          <div class="border-t border-slate-100 pt-4 mt-5">
+            <p class="font-semibold text-slate-900 text-sm">[Client Name]</p>
+            <p class="text-slate-400 text-xs mt-0.5">Sole Trader, South Yorkshire</p>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl p-7 border border-slate-200 shadow-sm flex flex-col">
+          <div class="flex gap-1 mb-5">
+            <svg class="w-4 h-4 text-amber-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-4 h-4 text-amber-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-4 h-4 text-amber-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-4 h-4 text-amber-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-4 h-4 text-amber-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          </div>
+          <p class="text-slate-600 text-sm leading-relaxed flex-1">&ldquo;I had no website at all before getting in touch. Within two weeks I had something I&rsquo;m genuinely proud to show people &mdash; and it&rsquo;s already brought in new enquiries.&rdquo;</p>
+          <div class="border-t border-slate-100 pt-4 mt-5">
+            <p class="font-semibold text-slate-900 text-sm">[Client Name]</p>
+            <p class="text-slate-400 text-xs mt-0.5">Small Business Owner, West Yorkshire</p>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl p-7 border border-slate-200 shadow-sm flex flex-col">
+          <div class="flex gap-1 mb-5">
+            <svg class="w-4 h-4 text-amber-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-4 h-4 text-amber-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-4 h-4 text-amber-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-4 h-4 text-amber-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-4 h-4 text-amber-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          </div>
+          <p class="text-slate-600 text-sm leading-relaxed flex-1">&ldquo;I was doing my own books and self assessment every year &mdash; always last minute, always stressful. Vantage took all of that off my plate, and they built me a proper website too. I&rsquo;ve had customers tell me they found me through Google, which just didn&rsquo;t happen before. Everything&rsquo;s on a fixed monthly fee so there are no nasty surprises. Genuinely can&rsquo;t recommend them enough.&rdquo;</p>
+          <div class="border-t border-slate-100 pt-4 mt-5">
+            <p class="font-semibold text-slate-900 text-sm">Quality Plants &amp; Flowers</p>
+            <p class="text-slate-400 text-xs mt-0.5">Sole Trader &middot; <a href="https://qualityplantsandflowers.com" target="_blank" rel="noopener" class="hover:text-amber-500 transition-colors">qualityplantsandflowers.com</a></p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ===== FAQ ===== -->
+  <section id="faq" class="py-20 bg-white">
+    <div class="max-w-3xl mx-auto px-6">
+
+      <div class="text-center mb-14">
+        <p class="text-amber-500 font-semibold text-sm uppercase tracking-widest mb-2">FAQ</p>
+        <h2 class="text-3xl md:text-4xl font-bold text-slate-900">Questions we get asked</h2>
+        <p class="text-slate-500 mt-4">Can&rsquo;t find what you&rsquo;re looking for? <a href="#contact" class="text-amber-600 hover:text-amber-500 underline underline-offset-2">Drop us a message.</a></p>
+      </div>
+
+      <div class="space-y-3">
+
+        <details class="faq-item border border-slate-200 rounded-xl overflow-hidden group">
+          <summary class="flex items-center justify-between px-6 py-5 cursor-pointer font-semibold text-slate-900 hover:bg-slate-50 transition-colors text-sm md:text-base">
+            <span>Do I need an accountant if I&rsquo;m a sole trader or freelancer?</span>
+            <svg class="faq-icon-plus w-5 h-5 text-amber-500 flex-shrink-0 ml-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v12M6 12h12"/></svg>
+            <svg class="faq-icon-minus w-5 h-5 text-amber-500 flex-shrink-0 ml-4 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 12h12"/></svg>
+          </summary>
+          <div class="px-6 pb-5 text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-4">
+            Probably yes, even if your finances feel fairly simple. A qualified accountant makes sure you&rsquo;re not overpaying tax, keeps you on the right side of HMRC, and takes the stress out of deadlines. We work with sole traders, freelancers, partnerships and limited companies of all sizes.
+          </div>
+        </details>
+
+        <details class="faq-item border border-slate-200 rounded-xl overflow-hidden">
+          <summary class="flex items-center justify-between px-6 py-5 cursor-pointer font-semibold text-slate-900 hover:bg-slate-50 transition-colors text-sm md:text-base">
+            <span>What is Making Tax Digital (MTD) and does it affect me?</span>
+            <svg class="faq-icon-plus w-5 h-5 text-amber-500 flex-shrink-0 ml-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v12M6 12h12"/></svg>
+            <svg class="faq-icon-minus w-5 h-5 text-amber-500 flex-shrink-0 ml-4 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 12h12"/></svg>
+          </summary>
+          <div class="px-6 pb-5 text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-4">
+            Making Tax Digital is HMRC&rsquo;s move to digital record-keeping and regular reporting. If you&rsquo;re VAT-registered, you&rsquo;re already affected. MTD for Income Tax is being rolled out for sole traders and landlords from 2026 onwards. We keep all our clients fully compliant &mdash; it&rsquo;s included as standard.
+          </div>
+        </details>
+
+        <details class="faq-item border border-slate-200 rounded-xl overflow-hidden">
+          <summary class="flex items-center justify-between px-6 py-5 cursor-pointer font-semibold text-slate-900 hover:bg-slate-50 transition-colors text-sm md:text-base">
+            <span>I already have an accountant &mdash; can you take over?</span>
+            <svg class="faq-icon-plus w-5 h-5 text-amber-500 flex-shrink-0 ml-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v12M6 12h12"/></svg>
+            <svg class="faq-icon-minus w-5 h-5 text-amber-500 flex-shrink-0 ml-4 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 12h12"/></svg>
+          </summary>
+          <div class="px-6 pb-5 text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-4">
+            Yes, absolutely. We handle the switchover for you &mdash; we&rsquo;ll contact your previous accountant to request your records and take it from there. It&rsquo;s usually a smooth process and you won&rsquo;t need to do much beyond signing a couple of forms.
+          </div>
+        </details>
+
+        <details class="faq-item border border-slate-200 rounded-xl overflow-hidden">
+          <summary class="flex items-center justify-between px-6 py-5 cursor-pointer font-semibold text-slate-900 hover:bg-slate-50 transition-colors text-sm md:text-base">
+            <span>Do you work with businesses outside South Yorkshire?</span>
+            <svg class="faq-icon-plus w-5 h-5 text-amber-500 flex-shrink-0 ml-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v12M6 12h12"/></svg>
+            <svg class="faq-icon-minus w-5 h-5 text-amber-500 flex-shrink-0 ml-4 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 12h12"/></svg>
+          </summary>
+          <div class="px-6 pb-5 text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-4">
+            Yes. We&rsquo;re based in South Yorkshire and know the area well, but most of our work is done remotely and we work with clients across the UK. A phone or video call works just as well as a face-to-face meeting, so location is rarely a barrier.
+          </div>
+        </details>
+
+        <details class="faq-item border border-slate-200 rounded-xl overflow-hidden">
+          <summary class="flex items-center justify-between px-6 py-5 cursor-pointer font-semibold text-slate-900 hover:bg-slate-50 transition-colors text-sm md:text-base">
+            <span>How does pricing work &mdash; is there a long tie-in?</span>
+            <svg class="faq-icon-plus w-5 h-5 text-amber-500 flex-shrink-0 ml-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v12M6 12h12"/></svg>
+            <svg class="faq-icon-minus w-5 h-5 text-amber-500 flex-shrink-0 ml-4 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 12h12"/></svg>
+          </summary>
+          <div class="px-6 pb-5 text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-4">
+            We work on a clear monthly fee with no hidden charges. There&rsquo;s no long contract to sign &mdash; we want to earn your trust month by month. Your quote is based on your specific situation, so we&rsquo;ll always walk you through what&rsquo;s included before you commit to anything.
+          </div>
+        </details>
+
+        <details class="faq-item border border-slate-200 rounded-xl overflow-hidden">
+          <summary class="flex items-center justify-between px-6 py-5 cursor-pointer font-semibold text-slate-900 hover:bg-slate-50 transition-colors text-sm md:text-base">
+            <span>What does the website add-on include?</span>
+            <svg class="faq-icon-plus w-5 h-5 text-amber-500 flex-shrink-0 ml-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v12M6 12h12"/></svg>
+            <svg class="faq-icon-minus w-5 h-5 text-amber-500 flex-shrink-0 ml-4 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 12h12"/></svg>
+          </summary>
+          <div class="px-6 pb-5 text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-4">
+            We build a custom, mobile-friendly website for your business, then handle everything on an ongoing basis: hosting, domain, SSL, Google Business Profile setup, local SEO, content updates and monthly performance reports showing how your site is doing and where visitors are coming from. No technical knowledge needed on your part &mdash; it&rsquo;s all covered in the monthly fee. You can add it to any accountancy plan from £125/month, or take it as a standalone service. Already have a site? We can take that over and improve it instead.
+          </div>
+        </details>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact" class="py-20 bg-slate-900">
+    <div class="max-w-4xl mx-auto px-6">
+
+      <div class="text-center mb-12">
+        <p class="text-amber-400 font-semibold text-sm uppercase tracking-widest mb-2">Get in Touch</p>
+        <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">Let&rsquo;s have a chat</h2>
+        <p class="text-slate-400 max-w-lg mx-auto">Fill in the form below and we&rsquo;ll be in touch within one working day. No obligation, just a friendly conversation.</p>
+      </div>
+
+      <form id="enquiry-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" class="bg-slate-800 rounded-2xl p-8 md:p-10">
+
+        <div class="grid md:grid-cols-2 gap-5 mb-5">
+          <div>
+            <label for="name" class="block text-sm font-medium text-slate-300 mb-1.5">Your Name <span class="text-amber-400">*</span></label>
+            <input type="text" id="name" name="name" required autocomplete="name" placeholder="Your full name"
+              class="w-full bg-slate-700 border border-slate-600 focus:border-amber-400 focus:outline-none text-white placeholder-slate-500 rounded-lg px-4 py-3 text-sm transition-colors">
+          </div>
+          <div>
+            <label for="business" class="block text-sm font-medium text-slate-300 mb-1.5">Business Name</label>
+            <input type="text" id="business" name="business" autocomplete="organization" placeholder="Business or trading name"
+              class="w-full bg-slate-700 border border-slate-600 focus:border-amber-400 focus:outline-none text-white placeholder-slate-500 rounded-lg px-4 py-3 text-sm transition-colors">
+          </div>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-5 mb-5">
+          <div>
+            <label for="email" class="block text-sm font-medium text-slate-300 mb-1.5">Email Address <span class="text-amber-400">*</span></label>
+            <input type="email" id="email" name="email" required autocomplete="email" placeholder="your@email.com"
+              class="w-full bg-slate-700 border border-slate-600 focus:border-amber-400 focus:outline-none text-white placeholder-slate-500 rounded-lg px-4 py-3 text-sm transition-colors">
+          </div>
+          <div>
+            <label for="phone" class="block text-sm font-medium text-slate-300 mb-1.5">Phone Number <span class="text-slate-500 font-normal">(optional)</span></label>
+            <input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="Your phone number"
+              class="w-full bg-slate-700 border border-slate-600 focus:border-amber-400 focus:outline-none text-white placeholder-slate-500 rounded-lg px-4 py-3 text-sm transition-colors">
+          </div>
+        </div>
+
+        <div class="mb-5">
+          <p class="block text-sm font-medium text-slate-300 mb-3">What are you interested in? <span class="text-amber-400">*</span></p>
+          <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3">
+            <label class="interest-label cursor-pointer border border-slate-600 rounded-lg px-3 py-2.5 text-sm text-slate-300 transition-colors">
+              <input type="checkbox" name="interest" value="Essentials" class="sr-only">
+              <span class="flex items-center gap-2">
+                <span class="check-icon w-4 h-4 rounded border border-slate-500 flex items-center justify-center flex-shrink-0">
+                  <svg class="w-2.5 h-2.5 text-amber-400 hidden" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                </span>
+                Essentials
+              </span>
+            </label>
+            <label class="interest-label cursor-pointer border border-slate-600 rounded-lg px-3 py-2.5 text-sm text-slate-300 transition-colors">
+              <input type="checkbox" name="interest" value="Professional" class="sr-only">
+              <span class="flex items-center gap-2">
+                <span class="check-icon w-4 h-4 rounded border border-slate-500 flex items-center justify-center flex-shrink-0">
+                  <svg class="w-2.5 h-2.5 text-amber-400 hidden" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                </span>
+                Professional
+              </span>
+            </label>
+            <label class="interest-label cursor-pointer border border-slate-600 rounded-lg px-3 py-2.5 text-sm text-slate-300 transition-colors">
+              <input type="checkbox" name="interest" value="Strategic" class="sr-only">
+              <span class="flex items-center gap-2">
+                <span class="check-icon w-4 h-4 rounded border border-slate-500 flex items-center justify-center flex-shrink-0">
+                  <svg class="w-2.5 h-2.5 text-amber-400 hidden" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                </span>
+                Strategic
+              </span>
+            </label>
+            <label class="interest-label cursor-pointer border border-slate-600 rounded-lg px-3 py-2.5 text-sm text-slate-300 transition-colors">
+              <input type="checkbox" name="interest" value="Website" class="sr-only">
+              <span class="flex items-center gap-2">
+                <span class="check-icon w-4 h-4 rounded border border-slate-500 flex items-center justify-center flex-shrink-0">
+                  <svg class="w-2.5 h-2.5 text-amber-400 hidden" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                </span>
+                Website &amp; SEO
+              </span>
+            </label>
+            <label class="interest-label cursor-pointer border border-slate-600 rounded-lg px-3 py-2.5 text-sm text-slate-300 transition-colors">
+              <input type="checkbox" name="interest" value="Not sure" class="sr-only">
+              <span class="flex items-center gap-2">
+                <span class="check-icon w-4 h-4 rounded border border-slate-500 flex items-center justify-center flex-shrink-0">
+                  <svg class="w-2.5 h-2.5 text-amber-400 hidden" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                </span>
+                Not sure yet
+              </span>
+            </label>
+          </div>
+        </div>
+
+        <div class="mb-7">
+          <label for="message" class="block text-sm font-medium text-slate-300 mb-1.5">Anything else? <span class="text-slate-500 font-normal">(optional)</span></label>
+          <textarea id="message" name="message" rows="4" placeholder="Tell us a bit about your business and what you're looking for"
+            class="w-full bg-slate-700 border border-slate-600 focus:border-amber-400 focus:outline-none text-white placeholder-slate-500 rounded-lg px-4 py-3 text-sm transition-colors resize-none"></textarea>
+        </div>
+
+        <div id="form-error" class="hidden mb-5 p-4 bg-red-500/15 border border-red-500/30 text-red-300 rounded-lg text-sm">
+          Something went wrong. Please email us directly at <a href="mailto:[YOUR EMAIL]" class="underline hover:text-red-200">[YOUR EMAIL]</a>.
+        </div>
+
+        <button type="submit" id="submit-btn"
+          class="w-full bg-amber-500 hover:bg-amber-400 disabled:opacity-60 text-slate-900 font-bold py-3.5 rounded-lg transition-colors text-sm">
+          Send Enquiry
+        </button>
+
+        <p class="text-center text-xs text-slate-500 mt-4">We aim to respond within one working day.</p>
+      </form>
+
+    </div>
+  </section>
+
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="bg-slate-950 text-slate-400">
+    <div class="max-w-6xl mx-auto px-6 py-14">
+      <div class="grid md:grid-cols-3 gap-10 pb-10 border-b border-slate-800">
+
+        <div>
+          <p class="font-bold text-slate-100 text-base mb-1"><span class="text-amber-400">Vantage</span> Accounting</p>
+          <p class="text-xs text-amber-400/70 italic mb-3">See your business more clearly.</p>
+          <p class="text-sm leading-relaxed mb-4">CGMA-qualified accountancy for small businesses &mdash; personal, straightforward, and no hidden costs.</p>
+          <p class="text-xs leading-relaxed">Based in South Yorkshire<br>Serving clients across Yorkshire and the UK</p>
+        </div>
+
+        <div>
+          <p class="font-semibold text-slate-200 text-xs uppercase tracking-widest mb-4">Quick Links</p>
+          <ul class="space-y-2.5 text-sm">
+            <li><a href="#services" class="hover:text-amber-400 transition-colors">Services</a></li>
+            <li><a href="#about" class="hover:text-amber-400 transition-colors">About</a></li>
+            <li><a href="#how-it-works" class="hover:text-amber-400 transition-colors">How It Works</a></li>
+            <li><a href="#faq" class="hover:text-amber-400 transition-colors">FAQ</a></li>
+            <li><a href="#contact" class="hover:text-amber-400 transition-colors">Get in Touch</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <p class="font-semibold text-slate-200 text-xs uppercase tracking-widest mb-4">Contact</p>
+          <ul class="space-y-2.5 text-sm">
+            <li><a href="mailto:[YOUR EMAIL]" class="hover:text-amber-400 transition-colors">[YOUR EMAIL]</a></li>
+            <li><a href="tel:[YOUR PHONE]" class="hover:text-amber-400 transition-colors">[YOUR PHONE]</a></li>
+          </ul>
+        </div>
+
+      </div>
+      <div class="pt-6 flex flex-col md:flex-row justify-between items-center gap-3 text-xs">
+        <p>&copy; 2026 Vantage Accounting. All rights reserved.</p>
+        <a href="privacy-policy.html" class="hover:text-amber-400 transition-colors">Privacy Policy</a>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- Mobile sticky CTA — hidden when contact section is visible -->
+  <div id="sticky-cta" class="fixed bottom-0 left-0 right-0 z-40 md:hidden bg-slate-900/97 border-t border-slate-700/60 px-4 py-3 flex gap-3 transition-all duration-300">
+    <a href="tel:[YOUR PHONE]" class="flex-1 text-center border border-slate-600 hover:border-amber-400 hover:text-amber-400 text-slate-300 font-semibold text-sm py-3 rounded-lg transition-colors">
+      Call Us
+    </a>
+    <a href="#contact" class="flex-1 text-center bg-amber-500 hover:bg-amber-400 text-slate-900 font-bold text-sm py-3 rounded-lg transition-colors">
+      Get in Touch
+    </a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
