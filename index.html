@@ -119,52 +119,91 @@
   <!-- ===== HERO ===== -->
   <section id="home" class="min-h-screen hero-bg flex items-center pt-20">
     <div class="max-w-6xl mx-auto px-6 py-14 md:py-24">
-      <div class="max-w-3xl">
+      <div class="grid md:grid-cols-2 gap-16 md:gap-10 items-center">
 
-        <div class="inline-flex items-center gap-2 bg-amber-500/10 border border-amber-500/30 text-amber-300 text-xs font-semibold px-3 py-1.5 rounded-full mb-7 tracking-wide uppercase">
-          <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 20 20">
-            <path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"/>
-          </svg>
-          South Yorkshire &amp; Beyond
+        <div>
+
+          <div class="inline-flex items-center gap-2 bg-amber-500/10 border border-amber-500/30 text-amber-300 text-xs font-semibold px-3 py-1.5 rounded-full mb-7 tracking-wide uppercase">
+            <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"/>
+            </svg>
+            South Yorkshire &amp; Beyond
+          </div>
+
+          <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold text-white leading-tight mb-6">
+            Running a business?<br>
+            <span class="text-amber-400">Let&rsquo;s get you sorted.</span>
+          </h1>
+
+          <p class="text-lg md:text-xl text-slate-300 mb-3 leading-relaxed">
+            Professional accountancy and a proper online presence &mdash; backed by CGMA-qualified expertise and delivered with a personal touch.
+          </p>
+          <p class="text-base text-slate-400 mb-10">
+            No agencies. No call centres. Just straight-talking support for small businesses &mdash; wherever you are.
+          </p>
+
+          <div class="flex flex-wrap gap-4">
+            <a href="#services" class="bg-amber-500 hover:bg-amber-400 text-slate-900 font-bold px-6 py-3 rounded-lg transition-colors text-sm">
+              See What&rsquo;s Included
+            </a>
+            <a href="#contact" class="border border-slate-600 hover:border-amber-400 hover:text-amber-400 text-slate-300 font-medium px-6 py-3 rounded-lg transition-colors text-sm">
+              Get a Free Chat
+            </a>
+          </div>
+
+          <div class="grid grid-cols-2 lg:grid-cols-4 gap-6 mt-14 pt-8 border-t border-slate-700/60">
+            <div>
+              <div class="text-2xl font-bold text-amber-400">CGMA</div>
+              <div class="text-xs text-slate-500 mt-0.5">Qualified Accountant</div>
+            </div>
+            <div>
+              <div class="text-2xl font-bold text-amber-400">£85<span class="text-base font-normal">/mo</span></div>
+              <div class="text-xs text-slate-500 mt-0.5">Essentials from</div>
+            </div>
+            <div>
+              <div class="text-2xl font-bold text-amber-400">Local</div>
+              <div class="text-xs text-slate-500 mt-0.5">South Yorkshire based</div>
+            </div>
+            <div>
+              <div class="text-2xl font-bold text-amber-400">Fixed</div>
+              <div class="text-xs text-slate-500 mt-0.5">Monthly fee, no surprises</div>
+            </div>
+          </div>
+
         </div>
 
-        <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold text-white leading-tight mb-6">
-          Running a business?<br>
-          <span class="text-amber-400">Let&rsquo;s get you sorted.</span>
-        </h1>
+        <!--
+          Hero image carousel.
+          To add real photos: on each .hero-slide below, remove the
+          bg-placeholder class and inline styles, and instead set
+          style="background-image:url('images/your-photo.jpg'); background-size:cover; background-position:center;"
+          Keep the .hero-slide class and the <span> caption (or delete the caption) as-is.
+        -->
+        <div class="relative hidden md:block">
+          <div id="hero-carousel" class="hero-carousel relative rounded-2xl overflow-hidden border border-slate-700/60 shadow-2xl aspect-[4/5]">
+            <div class="hero-slide active bg-placeholder" style="background: linear-gradient(135deg, #1e2d45 0%, #0b1628 100%);">
+              <svg class="w-10 h-10 opacity-30" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14M4 8h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+              <span class="text-xs text-slate-400 mt-3 tracking-wide uppercase">Your photo here</span>
+            </div>
+            <div class="hero-slide bg-placeholder" style="background: linear-gradient(135deg, #241a10 0%, #0b1628 100%);">
+              <svg class="w-10 h-10 opacity-30" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14M4 8h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+              <span class="text-xs text-slate-400 mt-3 tracking-wide uppercase">Your photo here</span>
+            </div>
+            <div class="hero-slide bg-placeholder" style="background: linear-gradient(135deg, #17233a 0%, #0b1628 100%);">
+              <svg class="w-10 h-10 opacity-30" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14M4 8h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+              <span class="text-xs text-slate-400 mt-3 tracking-wide uppercase">Your photo here</span>
+            </div>
 
-        <p class="text-lg md:text-xl text-slate-300 mb-3 leading-relaxed max-w-2xl">
-          Professional accountancy and a proper online presence &mdash; backed by CGMA-qualified expertise and delivered with a personal touch.
-        </p>
-        <p class="text-base text-slate-400 mb-10 max-w-xl">
-          No agencies. No call centres. Just straight-talking support for small businesses &mdash; wherever you are.
-        </p>
+            <div class="absolute bottom-5 left-1/2 -translate-x-1/2 flex gap-2 z-10">
+              <button class="hero-dot active" data-slide="0" aria-label="Show slide 1"></button>
+              <button class="hero-dot" data-slide="1" aria-label="Show slide 2"></button>
+              <button class="hero-dot" data-slide="2" aria-label="Show slide 3"></button>
+            </div>
+          </div>
 
-        <div class="flex flex-wrap gap-4">
-          <a href="#services" class="bg-amber-500 hover:bg-amber-400 text-slate-900 font-bold px-6 py-3 rounded-lg transition-colors text-sm">
-            See What&rsquo;s Included
-          </a>
-          <a href="#contact" class="border border-slate-600 hover:border-amber-400 hover:text-amber-400 text-slate-300 font-medium px-6 py-3 rounded-lg transition-colors text-sm">
-            Get a Free Chat
-          </a>
-        </div>
-
-        <div class="flex flex-wrap gap-6 md:gap-10 mt-14 pt-8 border-t border-slate-700/60">
-          <div>
-            <div class="text-2xl font-bold text-amber-400">CGMA</div>
-            <div class="text-xs text-slate-500 mt-0.5">Qualified Accountant</div>
-          </div>
-          <div>
-            <div class="text-2xl font-bold text-amber-400">£85<span class="text-base font-normal">/mo</span></div>
-            <div class="text-xs text-slate-500 mt-0.5">Essentials from</div>
-          </div>
-          <div>
-            <div class="text-2xl font-bold text-amber-400">Local</div>
-            <div class="text-xs text-slate-500 mt-0.5">South Yorkshire based</div>
-          </div>
-          <div>
-            <div class="text-2xl font-bold text-amber-400">Fixed</div>
-            <div class="text-xs text-slate-500 mt-0.5">Monthly fee, no surprises</div>
+          <div class="absolute -bottom-6 -left-6 bg-white rounded-xl shadow-xl px-5 py-4">
+            <div class="text-sm font-bold text-slate-900">📍 Barnsley &amp; beyond</div>
+            <div class="text-xs text-slate-500 mt-0.5">Serving local businesses since day one</div>
           </div>
         </div>
 
