@@ -62,6 +62,45 @@ if (stickyCta && contactSection) {
   ctaObserver.observe(contactSection);
 }
 
+// Hero image carousel
+const heroCarousel = document.getElementById('hero-carousel');
+if (heroCarousel) {
+  const slides = heroCarousel.querySelectorAll('.hero-slide');
+  const dots = heroCarousel.querySelectorAll('.hero-dot');
+  let current = 0;
+  let autoplay;
+
+  function showSlide(index) {
+    slides[current].classList.remove('active');
+    dots[current].classList.remove('active');
+    current = index;
+    slides[current].classList.add('active');
+    dots[current].classList.add('active');
+  }
+
+  function nextSlide() {
+    showSlide((current + 1) % slides.length);
+  }
+
+  const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  function startAutoplay() {
+    if (prefersReducedMotion) return;
+    autoplay = setInterval(nextSlide, 5000);
+  }
+
+  dots.forEach((dot, index) => {
+    dot.addEventListener('click', () => {
+      if (index === current) return;
+      showSlide(index);
+      clearInterval(autoplay);
+      startAutoplay();
+    });
+  });
+
+  startAutoplay();
+}
+
 // Enquiry form submission via Formspree
 const form = document.getElementById('enquiry-form');
 const submitBtn = document.getElementById('submit-btn');
